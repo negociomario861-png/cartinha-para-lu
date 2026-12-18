@@ -1,0 +1,9 @@
+CARTINHA DIGITAL PARA LU
+
+Projeto pronto para publicar no GitHub Pages.
+- index.html: álbum digital com 8 páginas.
+- assets/: fotos e música instrumental original.
+- A música começa quando a pessoa toca em “Música: tocar” (o navegador exige interação).
+- O botão “Som das páginas” liga/desliga o efeito de papel virando.
+
+Para publicar: envie a pasta e seus arquivos para o repositório GitHub, mantendo a pasta assets junto do index.html.

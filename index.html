@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#a94f6d">
+<title>Uma homenagem para Lu</title>
+<style>
+:root{--rose:#a94f6d;--wine:#713047;--paper:#fff9fb;--pink:#f4d3de;--ink:#462b35}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#fbeaf0,#e8bac8 70%,#d99bad);font-family:Georgia,serif;color:var(--ink);display:flex;align-items:center;justify-content:center;padding:18px}
+.shell{width:min(900px,100%)}.top{text-align:center;color:var(--wine);margin-bottom:12px}.top small{letter-spacing:.18em;text-transform:uppercase;font:600 11px Arial}.top h1{font-size:clamp(28px,6vw,42px);font-style:italic;font-weight:500;margin:8px 0}
+.book{position:relative;min-height:560px;background:var(--paper);border:1px solid #d9a2b2;border-radius:18px;box-shadow:0 20px 55px #71304733;overflow:hidden}.page{display:none;min-height:560px;padding:clamp(22px,5vw,48px);animation:appear .35s ease}.page.active{display:flex;flex-direction:column;justify-content:center}.page.cover{background:linear-gradient(145deg,#fff8fa,#f5d9e2);text-align:center;align-items:center}.eyebrow{color:var(--rose);letter-spacing:.15em;text-transform:uppercase;font:600 11px Arial}.script{font-style:italic;color:var(--rose)}.cover h2{font-size:clamp(50px,11vw,88px);font-weight:500;margin:16px 0 6px}.cover .sub{font-size:clamp(20px,4vw,28px);font-style:italic}.heart{font-size:34px;color:var(--rose);margin:12px}.quote{font-size:clamp(24px,5vw,36px);line-height:1.35;text-align:center;font-style:italic;color:var(--wine);padding:22px;background:#f7e1e8;border-radius:16px;margin:20px 0}.photo-page h3,.text-page h3{font-size:clamp(26px,5vw,36px);font-weight:500;font-style:italic;color:var(--rose);text-align:center;margin:0 0 18px}.photo{display:block;max-width:100%;max-height:390px;object-fit:contain;margin:auto;border-radius:12px;box-shadow:0 8px 24px #52263822}.caption{text-align:center;font-style:italic;color:#875166;margin:14px 0 0;font-size:17px}.message{font-size:16px;line-height:1.65}.message p{margin:0 0 13px}.message .em{color:var(--rose);font-weight:bold}.signature{text-align:center;font-size:clamp(42px,9vw,64px);font-style:italic;color:var(--rose);margin-top:24px}.controls{display:flex;align-items:center;justify-content:center;gap:12px;margin:15px auto 0;flex-wrap:wrap}.controls button{border:0;border-radius:30px;padding:12px 20px;background:var(--rose);color:white;font-weight:600;font-size:14px;cursor:pointer}.controls button:disabled{opacity:.35;cursor:not-allowed}.controls .sound{background:#fff8fa;color:var(--wine);border:1px solid #d9a2b2}.count{font:13px Arial;color:#713047;min-width:70px;text-align:center}.hint{text-align:center;color:#713047aa;font:12px Arial;margin-top:10px}
+@keyframes appear{from{opacity:.35;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:600px){body{padding:10px}.book,.page{min-height:560px}.page{padding:22px 18px}.message{font-size:15px;line-height:1.55}.photo{max-height:330px}}
+
+.final-heart-page{background:radial-gradient(circle at 50% 38%,#fff7fa 0,#f8dce6 48%,#f0c4d2 100%);text-align:center;align-items:center;overflow:hidden}
+.final-heart-page .eyebrow{margin-bottom:8px}
+.heart-reveal{width:min(390px,88vw);margin:8px auto 18px;filter:drop-shadow(0 12px 18px #8c365455);animation:heartPop 1.25s cubic-bezier(.18,.8,.25,1) both,heartBeat 2.2s 1.25s ease-in-out infinite}
+.heart-reveal svg{display:block;width:100%;height:auto;overflow:visible}
+.heart-reveal .heart-outline{fill:none;stroke:#fff8fb;stroke-width:5;stroke-linejoin:round}
+.final-thanks{font-size:clamp(25px,5.6vw,39px);line-height:1.3;color:var(--wine);font-style:italic;margin:4px 0 0;opacity:0;animation:thanksFade 1s 1s ease forwards}
+.final-heart{font-size:27px;color:#b34c70;margin-top:8px;opacity:0;animation:thanksFade .8s 1.45s ease forwards}
+@keyframes heartPop{0%{opacity:0;transform:scale(.12) rotate(-18deg)}65%{opacity:1;transform:scale(1.12) rotate(4deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes heartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.045)}28%{transform:scale(1)}42%{transform:scale(1.025)}56%{transform:scale(1)}}
+@keyframes thanksFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.heart-reveal,.final-thanks,.final-heart{animation:none;opacity:1}}
+
+</style></head>
+<body><audio id="backgroundMusic" src="assets/musica-original.wav" loop preload="auto"></audio><main class="shell"><header class="top"><small>Uma lembrança feita com carinho</small><h1>Um álbum para Lu <span class="script">♡</span></h1></header>
+<section class="book" aria-live="polite">
+<section class="page cover active"><div class="eyebrow">Com carinho,</div><h2 class="script">Oi, Lu!</h2><div class="sub">Uma pequena homenagem<br>por tudo o que você representa.</div><div class="heart">♡ ✿ ♡</div><p class="script" style="font-size:22px">Vire as páginas e reviva essas lembranças.</p></section>
+<section class="page photo-page"><h3>Momentos que ficam na memória</h3><img class="photo" src="assets/foto-01-equipe.jpg" alt="Foto de confraternização da equipe"><p class="caption">Obrigado por cada momento compartilhado e por todas as lembranças especiais. ♡</p></section>
+<section class="page photo-page"><h3>Boas lembranças</h3><img class="photo" src="assets/foto-02-encontro.jpg" alt="Equipe reunida em uma mesa"><p class="caption">Obrigado por cada sorriso, conversa e momento que tornou essa caminhada especial.</p></section>
+<section class="page photo-page"><h3>Uma equipe, muitas histórias</h3><img class="photo" src="assets/foto-03-equipe.jpg" alt="Foto do grupo reunido"><p class="caption">Sou grato por tudo que aprendi com você e por cada lembrança que vou guardar com carinho.</p></section>
+<section class="page photo-page"><h3>Mais um momento especial</h3><img class="photo" src="assets/foto-04-confraternizacao.jpg" alt="Foto da equipe em confraternização"><p class="caption">Obrigado pelo carinho, pela confiança e por fazer parte da minha história!</p></section>
+<section class="page text-page"><h3>Queria te agradecer...</h3><div class="message">
+<p>Queria começar te agradecendo por tudo, mas, antes, gostaria de falar um pouco sobre a experiência que tive com você durante esse tempo.</p>
+<p>Te conheci no financeiro, quando eu ainda era um jovem aprendiz, inexperiente, mas com muita vontade de aprender e mostrar meu trabalho. Como posso esquecer de todas as vezes em que você me ajudou naquela época? Sua ajuda foi fundamental para o meu aprendizado e crescimento.</p>
+<p>E, como se não bastasse, você me estendeu a mão mais uma vez, só que dessa vez me dando uma nova oportunidade de trabalhar com você.</p>
+<p>Antes de te enxergar como gerente, eu te vejo como uma mãe, alguém que sempre quer o melhor para seus filhos, que está sempre disposta a estender a mão, ajudar e apoiar.</p></div></section>
+<section class="page text-page"><h3>Isso nunca será um adeus...</h3><div class="message">
+<p>Agora, tenho a oportunidade de olhar para trás e te agradecer por tudo o que você fez por mim. Saiba que Deus está abençoando sua caminhada e que isso nunca será um adeus, mas apenas um até logo.</p>
+<p>Obrigado por todo o carinho, pela confiança e por acreditar no meu potencial. Saiba que, além de uma excelente gerente, você é uma mãe maravilhosa. E agora, mais do que nunca, com essa princesa, a quem já posso chamar de minha irmã mais nova, a Nandinha!</p></div><div class="quote">Mais que uma gerente,<br><strong>uma ótima mãe.</strong> ♡</div></section>
+<section class="page cover"><div class="eyebrow">Com gratidão</div><h2 class="script" style="font-size:clamp(38px,8vw,62px)">Obrigado por tudo!</h2><p style="font-size:19px;line-height:1.6">Saiba que você sempre será minha gerente e, muito além disso, uma segunda mãe para mim.</p><div class="heart">♡</div><div class="signature">Thalys</div></section>
+
+<section class="page final-heart-page">
+  <div class="eyebrow">Uma lembrança que fica para sempre</div>
+  <div class="heart-reveal" aria-label="As quatro fotos reunidas dentro de um coração">
+    <svg viewBox="0 0 400 360" role="img" aria-label="Colagem das quatro fotos em formato de coração">
+      <defs>
+        <clipPath id="heartClip">
+          <path d="M200 342 C170 315 24 211 24 112 C24 46 75 14 130 14 C164 14 188 33 200 60 C212 33 236 14 270 14 C325 14 376 46 376 112 C376 211 230 315 200 342 Z"/>
+        </clipPath>
+      </defs>
+      <g clip-path="url(#heartClip)">
+        <image href="assets/foto-01-equipe.jpg" x="0" y="0" width="200" height="180" preserveAspectRatio="xMidYMid slice"/>
+        <image href="assets/foto-02-encontro.jpg" x="200" y="0" width="200" height="180" preserveAspectRatio="xMidYMid slice"/>
+        <image href="assets/foto-03-equipe.jpg" x="0" y="180" width="200" height="180" preserveAspectRatio="xMidYMid slice"/>
+        <image href="assets/foto-04-confraternizacao.jpg" x="200" y="180" width="200" height="180" preserveAspectRatio="xMidYMid slice"/>
+        <path d="M200 0 V360 M0 180 H400" stroke="#fff8fb" stroke-width="5" opacity=".9"/>
+      </g>
+      <path class="heart-outline" d="M200 342 C170 315 24 211 24 112 C24 46 75 14 130 14 C164 14 188 33 200 60 C212 33 236 14 270 14 C325 14 376 46 376 112 C376 211 230 315 200 342 Z"/>
+    </svg>
+  </div>
+  <p class="final-thanks">Eu sempre serei grato a você ❤️</p>
+  <div class="final-heart">Com carinho, Thalys</div>
+</section>
+</section>
+<nav class="controls"><button id="prev" disabled>← Voltar</button><span class="count" id="count">1 / 9</span><button id="next">Próxima →</button><button class="sound" id="music" aria-pressed="false">♫ Música: tocar</button><button class="sound" id="pageSound" aria-pressed="true">✉ Som das páginas: ligado</button></nav><p class="hint">Toque em “Próxima” para virar as páginas. Ative a música e o som de papel nos botões.</p>
+</main>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+let current=0;
+const prev=document.getElementById('prev');
+const next=document.getElementById('next');
+const count=document.getElementById('count');
+const musicButton=document.getElementById('music');
+const pageSoundButton=document.getElementById('pageSound');
+const music=document.getElementById('backgroundMusic');
+let pageSoundOn=true;
+
+function paperSound(){
+  if(!pageSoundOn)return;
+  try{
+    const AudioCtx=window.AudioContext||window.webkitAudioContext;
+    const ctx=new AudioCtx();
+    const duration=.42;
+    const length=Math.floor(ctx.sampleRate*duration);
+    const buffer=ctx.createBuffer(1,length,ctx.sampleRate);
+    const data=buffer.getChannelData(0);
+    for(let i=0;i<length;i++){
+      const t=i/length;
+      const envelope=Math.pow(1-t,2.4)*(0.35+0.65*Math.sin(Math.PI*t));
+      data[i]=(Math.random()*2-1)*envelope*.42;
+    }
+    const source=ctx.createBufferSource();
+    const filter=ctx.createBiquadFilter();
+    const gain=ctx.createGain();
+    source.buffer=buffer;
+    filter.type='bandpass';
+    filter.frequency.setValueAtTime(950,ctx.currentTime);
+    filter.frequency.exponentialRampToValueAtTime(2600,ctx.currentTime+duration*.45);
+    filter.Q.value=.65;
+    gain.gain.setValueAtTime(.32,ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+duration);
+    source.connect(filter);filter.connect(gain);gain.connect(ctx.destination);
+    source.start();source.stop(ctx.currentTime+duration);
+    source.onended=()=>ctx.close();
+  }catch(e){}
+}
+
+function show(i){
+  const target=Math.max(0,Math.min(pages.length-1,i));
+  if(target===current)return;
+  pages[current].classList.remove('active');
+  current=target;
+  pages[current].classList.add('active');
+  prev.disabled=current===0;
+  next.disabled=current===pages.length-1;
+  count.textContent=`${current+1} / ${pages.length}`;
+  paperSound();
+}
+prev.addEventListener('click',()=>show(current-1));
+next.addEventListener('click',()=>show(current+1));
+pageSoundButton.addEventListener('click',()=>{
+  pageSoundOn=!pageSoundOn;
+  pageSoundButton.textContent=pageSoundOn?'✉ Som das páginas: ligado':'✉ Som das páginas: desligado';
+  pageSoundButton.setAttribute('aria-pressed',String(pageSoundOn));
+});
+musicButton.addEventListener('click',async()=>{
+  if(music.paused){
+    try{
+      await music.play();
+      musicButton.textContent='♫ Música: pausar';
+      musicButton.setAttribute('aria-pressed','true');
+    }catch(e){
+      musicButton.textContent='♫ Toque para tentar novamente';
+    }
+  }else{
+    music.pause();
+    musicButton.textContent='♫ Música: tocar';
+    musicButton.setAttribute('aria-pressed','false');
+  }
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight')show(current+1);
+  if(e.key==='ArrowLeft')show(current-1);
+});
+</script></body></html>
